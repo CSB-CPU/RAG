@@ -1,0 +1,25 @@
+# 依赖包（最重要，必须加）
+node_modules/
+
+# 构建输出文件（打包后的代码）
+dist/
+dist-ssr/
+
+# 本地开发环境文件（包含本地配置、密钥等）
+.env
+.env.local
+.env.*.local
+
+# 日志文件
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 编辑器配置文件（VS Code 等）
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
