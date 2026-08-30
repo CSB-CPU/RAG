@@ -1,0 +1,26 @@
+{
+  "name": "rag-knowledge-hub",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CSB-CPU/RAG.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/CSB-CPU/RAG/issues"
+  },
+  "homepage": "https://github.com/CSB-CPU/RAG#readme",
+  "dependencies": {
+    "next": "^16.1.6",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  }
+}
